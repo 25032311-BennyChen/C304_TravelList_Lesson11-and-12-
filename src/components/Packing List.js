@@ -1,3 +1,5 @@
+import Item from "./Item";
+
 function PackingList({ itemProp, onDeleteItem, onUpdateItem }) {
   return (
     <div className="list">
